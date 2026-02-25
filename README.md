@@ -50,4 +50,4 @@ class Solution {
     }
 }
 
-⏱ Time Complexity: O(2^n)
+⏱ Time Complexity: O(2^n) .
